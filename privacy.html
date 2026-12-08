@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>かけそば総代記 - プライバシーポリシー</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif;
+      background: #1a0e05;
+      color: #f5ead8;
+      line-height: 1.8;
+    }
+    header {
+      background: linear-gradient(135deg, #3a1a05, #6b2f08);
+      padding: 40px 20px;
+      text-align: center;
+      border-bottom: 3px solid #c8860a;
+    }
+    header h1 {
+      font-size: 2em;
+      color: #ffd84a;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+      margin-bottom: 8px;
+    }
+    header p { color: #e8d0a0; }
+    nav {
+      background: #2a1208;
+      display: flex;
+      justify-content: center;
+      border-bottom: 2px solid #c8860a;
+    }
+    nav a {
+      color: #ffd84a;
+      text-decoration: none;
+      padding: 14px 28px;
+      font-size: 0.95em;
+      transition: background 0.2s;
+    }
+    nav a:hover { background: #3a1a05; }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    section { margin-bottom: 40px; }
+    h2 {
+      font-size: 1.3em;
+      color: #ffd84a;
+      border-left: 5px solid #c8860a;
+      padding-left: 14px;
+      margin-bottom: 16px;
+    }
+    p { margin-bottom: 12px; color: #e8d0a0; }
+    ul {
+      margin: 0 0 12px 20px;
+      color: #e8d0a0;
+    }
+    ul li { margin-bottom: 6px; }
+    .card {
+      background: #2a1208;
+      border: 1px solid #5a3010;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .updated {
+      text-align: right;
+      color: #a08060;
+      font-size: 0.85em;
+      margin-bottom: 30px;
+    }
+    footer {
+      background: #0e0804;
+      text-align: center;
+      padding: 24px;
+      color: #7a5030;
+      font-size: 0.85em;
+      border-top: 1px solid #3a1a05;
+    }
+    footer a { color: #c8860a; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍜 かけそば総代記</h1>
+  <p>プライバシーポリシー</p>
+</header>
+
+<nav>
+  <a href="index.html">← サポートページへ戻る</a>
+</nav>
+
+<div class="container">
+
+  <p class="updated">制定日：2026年　最終更新日：2026年12月</p>
+
+  <section>
+    <h2>はじめに</h2>
+    <div class="card">
+      <p>本プライバシーポリシーは、「かけそば総代記」（以下「本アプリ」）における情報の取り扱いについて定めるものです。本アプリをご利用いただくことで、本ポリシーの内容にご同意いただいたものとみなします。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>収集する情報</h2>
+    <div class="card">
+      <p>本アプリは、世界ランキング機能のために以下の情報をサーバー（Google Firebase）に送信・保存します。</p>
+      <ul>
+        <li><strong style="color:#ffd84a">プレイヤー名</strong>：ユーザーが任意で入力した名前。個人を特定できる情報の入力は不要です。</li>
+        <li><strong style="color:#ffd84a">ゲームスコア（売上）</strong>：ゲームで獲得した売上金額。</li>
+        <li><strong style="color:#ffd84a">位置情報（任意）</strong>：ランキングに場所を表示するために使用します。日本国内では都道府県名、海外では国名と都市名が記録されます。位置情報の使用許可はユーザーが選択でき、拒否した場合は「南極」と表示されます。</li>
+        <li><strong style="color:#ffd84a">プレイ時間</strong>：ゲームを開始してから終了するまでの時間（秒数）。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Firebaseについて</h2>
+    <div class="card">
+      <p>本アプリはGoogle LLC提供の「Firebase」（Firestore）を使用してランキングデータを管理しています。送信されたデータはFirebaseのサーバーに保存され、全プレイヤーに公開されるランキングとして表示されます。</p>
+      <p>Firebaseのプライバシーポリシーについては、Google のプライバシーポリシー（<a href="https://policies.google.com/privacy" style="color:#ffd84a;" target="_blank">https://policies.google.com/privacy</a>）をご参照ください。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>位置情報について</h2>
+    <div class="card">
+      <p>本アプリは、ランキングに場所を表示する目的のみで位置情報を使用します。</p>
+      <ul>
+        <li>位置情報の使用許可はゲーム終了後に求められ、ユーザーが任意で選択できます。</li>
+        <li>許可しない場合、ランキングの場所表示は「南極」となります。</li>
+        <li>取得した位置情報（都道府県名・国名・都市名）はランキングデータとしてFirebaseに保存されます。</li>
+        <li>位置情報の正確な緯度・経度はサーバーに送信されません。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>広告について</h2>
+    <div class="card">
+      <p>本アプリは現在、広告を表示しておりません。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>アナリティクスについて</h2>
+    <div class="card">
+      <p>本アプリは現在、サードパーティのアナリティクスツールを使用しておりません。</p>
+      <p>App Store Connectを通じてAppleが提供する匿名の使用状況データ（クラッシュレポート等）については、Appleのプライバシーポリシーに従い収集される場合があります。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>SNSシェア機能について</h2>
+    <div class="card">
+      <p>本アプリのゲーム終了後に、スコアをX（旧Twitter）・LINE・Threads・Instagram（ストーリーズ）にシェアする機能があります。</p>
+      <p>シェアを行う場合は、iOS標準の共有機能（UIActivityViewController）またはInstagramの公式共有APIを使用します。シェアの実行はユーザーご自身の操作によるものであり、開発者がその内容を収集・保存することはありません。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>お子様のプライバシー</h2>
+    <div class="card">
+      <p>本アプリは13歳未満のお子様から意図的に個人情報を収集しません。ランキング登録に使用するプレイヤー名は任意の文字列であり、実名の入力は不要です。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>プライバシーポリシーの変更</h2>
+    <div class="card">
+      <p>本プライバシーポリシーは、必要に応じて改訂することがあります。変更があった場合は、本ページにて最新版を公開します。重要な変更の場合はアプリのアップデートを通じてお知らせします。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>お問い合わせ</h2>
+    <div class="card">
+      <p>プライバシーポリシーに関するご質問・ご意見は、下記までお問い合わせください。</p>
+      <p><a href="mailto:damed6830@gmail.com" style="color:#ffd84a;">damed6830@gmail.com</a></p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p><a href="index.html">サポートページ</a>　|　© 2026 かけそば総代記</p>
+</footer>
+
+</body>
+</html>
